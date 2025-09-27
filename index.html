@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أمن الغذاء في الأردن — Food Security in Jordan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash">
+  <div class="logo-anim">ف</div>
+  <div style="margin-top:14px;font-size:18px;opacity:.95">أمن الغذاء في الأردن — تحميل...</div>
+</div>
+
+<div class="topbar">
+  <div class="left">
+    <div class="brand">
+      <div class="logo">ف</div>
+      <div>
+        <div style="font-weight:800">أمن الغذاء — الأردن</div>
+        <div class="small">موقع مبسط للعرض والمسابقات</div>
+      </div>
+    </div>
+    <nav>
+      <a href="stats.html">الإحصاءات</a>
+      <a href="irrigation.html">أنظمة الري</a>
+      <a href="crops.html">المحاصيل</a>
+      <a href="vertical.html">الزراعة العمودية</a>
+      <a href="diseases.html">أمراض النبات</a>
+      <a href="refs.html">المراجع/تواصل</a>
+    </nav>
+  </div>
+  <div>
+    <button id="theme-toggle" class="btn">تبديل الوضع</button>
+  </div>
+</div>
+<div class="progress-wrap"><div id="progress" class="progress"></div></div>
+
+<main class="container" style="margin-top:86px">
+  <header class="header">
+    <div class="brand">
+      <div class="logo">ف</div>
+      <div>
+        <h1 style="margin:0">أمن الغذاء في الأردن</h1>
+        <div class="small">موقع تعليمي تفاعلي — متوافق مع المسابقات</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="intro">
+      <div class="card">
+        <h2>لمحة سريعة</h2>
+        <p>يغطي الموقع موضوع الأمن الغذائي في الأردن: الزراعة، الري، المحاصيل، الزراعة العمودية، وأمراض النبات. مصمم ليعمل على الموبايل والكمبيوتر، ويحتوي على خصائص تفاعلية مثل الرسوم البيانية، البحث، والوضع الليلي.</p>
+      </div>
+      <div class="grid" style="margin-top:12px">
+        <div class="card">
+          <h3>ما يمكنك فعله هنا</h3>
+          <ul>
+            <li>عرض إحصاءات بصرية (Chart.js)</li>
+            <li>بحث وفلترة للمحاصيل</li>
+            <li>نموذج اقتراح بسيط</li>
+            <li>شاشة ترحيب أنيقة وزر تغيير الوضع الداكن</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>نصائح للتقديم</h3>
+          <p class="small">ركز على الرسوم والإنفوجرافيك، قدّم بيانات واضحة واستخدم صور عالية الجودة لزيادة جاذبية المشروع في المسابقة.</p>
+        </div>
+      </div>
+    </div>
+    <div style="width:320px">
+      <div class="card">
+        <h3>الملخص السريع</h3>
+        <p class="small">الموقع محلي ولا يحتاج قاعدة بيانات. البيانات مخزنة في ملف JSON ويمكن تحديثه بسهولة.</p>
+        <a class="btn" href="stats.html">عرض الإحصاءات</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-top:18px">
+    <h3 class="small">روابط سريعة</h3>
+    <div class="chips">
+      <a class="chip" href="crops.html">المحاصيل</a>
+      <a class="chip" href="irrigation.html">الري</a>
+      <a class="chip" href="vertical.html">الزراعة العمودية</a>
+      <a class="chip" href="diseases.html">أمراض النبات</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>أنشأ الموقع تلقائيًا — مثال عملي للعرض في المسابقة.</div>
+    <div style="margin-top:6px">البيانات داخل ملف <code>data.json</code> ويمكنك تعديله بسهولة.</div>
+  </footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
